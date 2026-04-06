@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Todo</title>
+    <!-- Google Fonts for typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Tasks</h1>
+        </header>
+
+        <form id="todo-form" class="todo-form">
+            <div class="input-wrapper">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" />
+                <button type="submit" id="add-btn" class="add-btn" aria-label="Add Task">
+                    <!-- Plus Icon -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+        </form>
+
+        <div class="list-container">
+            <ul id="todo-list" class="todo-list">
+                <!-- Todo items will be populated here by JS -->
+            </ul>
+        </div>
+
+        <footer class="app-footer">
+            <span class="todo-count"><span id="active-count">0</span> items left</span>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            
+            <button id="clear-completed" class="clear-btn">Clear completed</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
